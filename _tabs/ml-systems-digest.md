@@ -9,6 +9,8 @@ A weekly summary of new arXiv papers on making large models faster and cheaper t
 > These digests are AI-assisted. Papers are found and summarized with Claude, mostly from their abstracts.
 {: .prompt-info }
 
+This page also lists the [Agentic GPU Serving](#agentic-gpu-serving) series.
+
 {% assign digests = site.categories['Weekly Digest'] | sort: 'date' | reverse %}
 {% assign current_month = '' %}
 {% for post in digests %}
@@ -23,6 +25,26 @@ A weekly summary of new arXiv papers on making large models faster and cheaper t
 
 <details markdown="1">
 <summary>Top 5 papers</summary>
+
+{% for paper in post.top_papers %}
+1. [{{ paper.title }}]({{ paper.url }})
+{%- endfor %}
+
+</details>
+{% endfor %}
+
+## Agentic GPU Serving
+
+A companion series on AI agents that write GPU kernels and tune LLM serving engines.
+
+{% assign scouts = site.categories['Agentic GPU Serving'] | sort: 'date' | reverse %}
+{% for post in scouts %}
+### [Agentic GPU Serving: week ending {{ post.date | date: '%b %-d' }}]({{ post.url | relative_url }})
+
+{{ post.description }}
+
+<details markdown="1">
+<summary>Top picks</summary>
 
 {% for paper in post.top_papers %}
 1. [{{ paper.title }}]({{ paper.url }})
