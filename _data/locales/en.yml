@@ -1,0 +1,3 @@
+# Adds the browser title for the custom sidebar tab; merged into the theme's own labels.
+tabs:
+  ml systems digest: ML Systems Digest
