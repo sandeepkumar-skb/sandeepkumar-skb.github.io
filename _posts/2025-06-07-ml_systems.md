@@ -5,6 +5,8 @@ categories: [Deep Learing, ML Systems, ML Acceleration]
 tags: [gpu, deep learning, ml_systems]     # TAG names should always be lowercase
 ---
 
+> This list is an archive and stops at June 2026. For newer papers, see the [ML Systems Digest](/ml-systems-digest/), a weekly summary with key results and trends.
+{: .prompt-info }
 
 # ML System Papers
 ## June 2026
